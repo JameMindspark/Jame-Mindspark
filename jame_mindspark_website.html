@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JAME Mindspark makes science simple through short, engaging podcasts and amazing discoveries.">
+  <title>JAME Mindspark | Explore. Discover. Understand.</title>
+  <style>
+    :root{--navy:#07152f;--blue:#0c3b72;--cyan:#54d9ff;--gold:#f5c45b;--ink:#10213b;--muted:#61718a;--paper:#f4f8fc}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{background:#07152f;color:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #234064}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:18px}
+    .brand{font-size:1.35rem;font-weight:800;letter-spacing:.3px}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:22px;font-size:.94rem;color:#dcecff}.navlinks a:hover{color:var(--cyan)}
+    .hero{background:radial-gradient(circle at 75% 20%,#165a91 0,#0b2b53 32%,#07152f 72%);color:white;padding:88px 0 82px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:36px}
+    .eyebrow{color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+    h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:1.04;margin:12px 0 18px;letter-spacing:-2px}
+    h1 span{color:var(--gold)}.hero p{max-width:620px;color:#d8e8f8;font-size:1.12rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;background:var(--gold);color:#17243a}
+    .btn.secondary{background:transparent;border:1px solid #8db4d8;color:white}
+    .orb{width:min(280px,70vw);aspect-ratio:1;border-radius:50%;margin:auto;background:radial-gradient(circle at 35% 30%,#fff 0,#9beaff 5%,#258cc7 20%,#123e79 48%,#06152f 72%);box-shadow:0 0 55px #39bffb88, inset -20px -25px 45px #020b1c;position:relative}
+    .orb:before,.orb:after{content:"";position:absolute;border:2px solid #f4c65e99;border-radius:50%;inset:22% -18%;transform:rotate(-25deg)}
+    .orb:after{inset:8% -8%;transform:rotate(55deg);border-color:#69dcff88}
+    section{padding:70px 0}.section-title{text-align:center;margin:0 auto 38px;max-width:700px}
+    .section-title h2{font-size:2.2rem;margin:0 0 8px;color:var(--navy)}.section-title p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{padding:25px;border-radius:18px;background:var(--paper);border:1px solid #e1eaf3}
+    .icon{font-size:2rem}.card h3{margin:12px 0 6px;color:var(--navy)}.card p{margin:0;color:var(--muted)}
+    .about{background:#f4f8fc}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .about h2{font-size:2.2rem;line-height:1.15;color:var(--navy)}.about p{color:var(--muted)}
+    .quote{background:var(--navy);color:white;border-radius:20px;padding:32px;font-size:1.35rem;font-weight:700}
+    .quote span{display:block;color:var(--gold);font-size:.95rem;margin-top:16px}
+    .cta{background:linear-gradient(120deg,#0b2b53,#0b5481);color:white;text-align:center}
+    .cta h2{font-size:2.3rem;margin:0 0 10px}.cta p{color:#d8e8f8;margin:0 auto 24px;max-width:650px}
+    footer{background:#061126;color:#c5d5e7;padding:28px 0;text-align:center;font-size:.9rem}footer strong{color:white}
+    @media(max-width:760px){.hero-grid,.about-grid{grid-template-columns:1fr}.orb{width:190px;grid-row:1}.hero{padding:58px 0}.cards{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.8rem}.brand{font-size:1.05rem}}
+    @media(max-width:430px){.navlinks a:nth-child(2){display:none}nav{align-items:flex-start}.navlinks{padding-top:5px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">JAME <span>Mindspark</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#topics">Topics</a><a href="#follow">Follow</a></div>
+</nav></div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Science made simple</div>
+      <h1>Explore the world.<br><span>Understand more.</span></h1>
+      <p>Welcome to JAME Mindspark — discover fascinating science, amazing facts, space, the human body, nature and technology through short, engaging learning videos and podcasts.</p>
+      <div class="actions"><a class="btn" href="#topics">Explore topics</a><a class="btn secondary" href="#follow">Follow JAME</a></div>
+    </div><div class="orb" aria-label="Abstract glowing science planet"></div>
+  </div></section>
+  <section id="topics"><div class="wrap">
+    <div class="section-title"><h2>Discover something amazing</h2><p>Curiosity starts with one question. Explore a new idea with JAME Mindspark.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">🌌</div><h3>Space & Universe</h3><p>Planets, stars, galaxies, black holes and the mysteries beyond Earth.</p></article>
+      <article class="card"><div class="icon">🧠</div><h3>Human Body & Mind</h3><p>Understand the brain, body, senses and surprising facts about being human.</p></article>
+      <article class="card"><div class="icon">🤖</div><h3>Science & Technology</h3><p>Discover inventions, artificial intelligence, nature and tomorrow's technology.</p></article>
+    </div>
+  </div></section>
+  <section class="about" id="about"><div class="wrap about-grid">
+    <div><div class="eyebrow">About the project</div><h2>Big ideas, explained simply.</h2>
+      <p>JAME Mindspark is a science-learning project created to make interesting ideas easier to explore. Our goal is to turn curiosity into understanding with clear, short and engaging content.</p>
+      <p>Whether you love space, science facts or new technology, there is always something new to discover.</p>
+    </div>
+    <div class="quote">“The more curious you are, the more you discover.”<span>JAME Mindspark</span></div>
+  </div></section>
+  <section class="cta" id="follow"><div class="wrap">
+    <h2>Stay curious. Keep learning.</h2>
+    <p>Follow JAME Mindspark on your favourite social platforms for science facts, short podcasts and new discoveries.</p>
+    <a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">Find us on social media</a>
+    <p style="font-size:.85rem;margin-top:16px">Replace this button link with your Instagram, TikTok, Facebook, Snapchat and X profile links.</p>
+  </div></section>
+</main>
+<footer><div class="wrap"><strong>JAME Mindspark</strong><br>Explore. Discover. Understand.<br>© 2026 JAME Mindspark</div></footer>
+</body></html>
